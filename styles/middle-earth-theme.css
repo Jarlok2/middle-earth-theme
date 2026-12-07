@@ -1,7 +1,7 @@
 /* ==================================================
    AVENTURAS EN LA TIERRA MEDIA
    Tema visual para la ficha de personaje D&D5e
-   Versión 1.0.0
+   Versión 1.0.1
    Foundry VTT 14.371 / D&D 5e 6.0.6
    ================================================== */
 
@@ -647,4 +647,8 @@ body.theme-dark .dnd5e2.sheet.actor.character textarea.untext {
 body.theme-dark .dnd5e2.sheet.actor.character .form-group > label,
 body.theme-dark .dnd5e2.sheet.actor.character .form-group > .hint {
     color: #a39880 !important;
+}
+/* Aumentar el tamaño del valor de los atributos */
+.dnd5e2.sheet.actor.character .ability-score .score {
+    font-size: 1.4rem;
 }
