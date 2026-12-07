@@ -3,7 +3,7 @@
   "id": "middle-earth-theme",
   "title": "Aventuras en la Tierra Media - Tema de ficha",
   "description": "Personalización visual de la ficha de personaje D&D5e inspirada en la Tierra Media, con pergamino, verdes forestales, detalles dorados y ajustes de legibilidad para modo oscuro.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
