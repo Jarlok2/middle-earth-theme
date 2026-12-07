@@ -1,0 +1,650 @@
+/* ==================================================
+   AVENTURAS EN LA TIERRA MEDIA
+   Tema visual para la ficha de personaje D&D5e
+   Versión 1.0.0
+   Foundry VTT 14.371 / D&D 5e 6.0.6
+   ================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&display=swap');
+
+
+/* 01. PALETA GENERAL Y CONFIGURACIÓN */
+
+.dnd5e2.sheet.actor.character {
+    --tm-parchment: #ede0c4;
+    --tm-parchment-light: #f5ecd8;
+    --tm-parchment-dark: #d4c19a;
+    --tm-green: #354536;
+    --tm-green-dark: #202d24;
+    --tm-green-light: #536349;
+    --tm-brown: #59432d;
+    --tm-gold: #a58a50;
+    --tm-gold-light: #c9b47c;
+    --tm-ink: #382d20;
+
+    --dnd5e-color-gold: #a58a50;
+    --dnd5e-color-crimson: #354536;
+    --dnd5e-color-parchment: #ede0c4;
+
+    --dnd5e-font-roboto: "Alegreya", Georgia, serif;
+    --dnd5e-font-roboto-condensed: "Alegreya", Georgia, serif;
+    --dnd5e-font-modesto: "Cinzel", Georgia, serif;
+
+    font-family: "Alegreya", Georgia, serif !important;
+    background: var(--tm-parchment) !important;
+    border: 2px solid var(--tm-gold);
+    border-radius: 6px;
+    box-shadow: 0 5px 15px #0005, 0 0 0 1px #59432d;
+}
+
+
+/* 02. FONDO DE PERGAMINO */
+
+.dnd5e2.sheet.actor.character .window-content,
+.dnd5e2.sheet.actor.character .sheet-body {
+    background-color: var(--tm-parchment) !important;
+    background-image:
+        linear-gradient(rgba(255, 249, 235, 0.45), rgba(255, 249, 235, 0.45)),
+        url("/modules/middle-earth-theme/assets/parchment.png") !important;
+    background-repeat: repeat;
+    background-size: auto, 900px 900px !important;
+    color: var(--tm-ink);
+}
+
+
+/* 03. BARRA SUPERIOR */
+
+.dnd5e2.sheet.actor.character .window-header {
+    background: var(--tm-green-dark) !important;
+    color: var(--tm-parchment-light) !important;
+    border-bottom: 2px solid var(--tm-gold);
+}
+
+.dnd5e2.sheet.actor.character .window-header button,
+.dnd5e2.sheet.actor.character .window-header a {
+    color: var(--tm-parchment-light) !important;
+}
+
+
+/* 04. CABECERA ILUSTRADA */
+
+.dnd5e2.sheet.actor.character .sheet-header {
+    background-image:
+        linear-gradient(90deg, rgba(20, 30, 20, 0.25), transparent),
+        url("/modules/middle-earth-theme/assets/banner-character.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    border-bottom: 3px double var(--tm-gold-light);
+    box-shadow:
+        inset 0 0 0 3px #202d2466,
+        inset 0 0 0 4px #c9b47c88,
+        inset 0 0 20px #0004;
+}
+
+
+/* 05. NOMBRE DEL PERSONAJE */
+
+.dnd5e2.sheet.actor.character .document-name {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #fff3d4 !important;
+    text-shadow: 1px 2px 3px #000, 0 0 12px #0008;
+}
+
+.dnd5e2.sheet.actor.character .document-name:focus {
+    background: #0002 !important;
+}
+
+
+/* 06. PANEL LATERAL DEL RETRATO */
+
+.dnd5e2.sheet.actor.character .card:has(.ac-badge) {
+    background: linear-gradient(160deg, #354536, #202d24) !important;
+    color: var(--tm-parchment-light);
+    border: 2px solid var(--tm-gold);
+    box-shadow: 0 3px 8px #382d2066;
+}
+
+.dnd5e2.sheet.actor.character .card-tab {
+    background: var(--tm-green-dark) !important;
+    color: var(--tm-gold-light) !important;
+}
+
+.dnd5e2.sheet.actor.character .card:has(.ac-badge) label {
+    color: #e0c995 !important;
+}
+
+
+/* 07. PUNTOS Y DADOS DE GOLPE */
+
+.dnd5e2.sheet.actor.character .meter {
+    background-color: #29372b !important;
+    border-color: var(--tm-gold) !important;
+}
+
+.dnd5e2.sheet.actor.character .meter.hit-points,
+.dnd5e2.sheet.actor.character .meter.hit-dice {
+    color: var(--tm-parchment-light);
+}
+
+.dnd5e2.sheet.actor.character .progress.hit-points::before {
+    background: linear-gradient(to right, #3d6038, #79955b) !important;
+}
+
+.dnd5e2.sheet.actor.character .meter.hit-dice::before {
+    background: linear-gradient(to right, #66532d, #b49b60) !important;
+}
+
+
+/* 08. CARACTERÍSTICAS */
+
+.dnd5e2.sheet.actor.character .ability-scores {
+    font-family: "Cinzel", Georgia, serif !important;
+}
+
+.dnd5e2.sheet.actor.character .ability-score {
+    color: var(--tm-ink);
+}
+
+.dnd5e2.sheet.actor.character .ability-score::before {
+    background-image: url("/modules/middle-earth-theme/assets/ability-score-tab.svg") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    filter: none !important;
+}
+
+.dnd5e2.sheet.actor.character .ability-score .score {
+    background: linear-gradient(#354536, #202d24) !important;
+    color: #fff3d4 !important;
+    border: 1px solid var(--tm-gold);
+    border-radius: 3px;
+    box-shadow: 0 2px 4px #0004;
+}
+
+.dnd5e2.sheet.actor.character .ability-score input {
+    background: transparent !important;
+    color: var(--tm-parchment-light) !important;
+}
+
+
+/* 09. EXPERIENCIA */
+
+.dnd5e2.sheet.actor.character .xp-bar {
+    background: var(--tm-green-dark) !important;
+    border-color: var(--tm-gold-light) !important;
+}
+
+.dnd5e2.sheet.actor.character .xp-bar::after {
+    background: var(--tm-gold-light) !important;
+}
+
+.dnd5e2.sheet.actor.character .xp-label {
+    background: rgba(237, 224, 196, 0.18) !important;
+    border: 1px solid var(--tm-gold-light) !important;
+    border-radius: 5px;
+    padding: 3px 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.25);
+    color: #f3e7cf !important;
+    text-shadow: 1px 1px 2px var(--tm-green-dark);
+}
+
+.dnd5e2.sheet.actor.character .xp-label .value,
+.dnd5e2.sheet.actor.character .xp-label .separator,
+.dnd5e2.sheet.actor.character .xp-label .max {
+    color: #fff3d6 !important;
+    text-shadow: 1px 1px 2px var(--tm-green-dark);
+    font-weight: 700;
+}
+
+
+/* 10. BOTONES */
+
+.dnd5e2.sheet.actor.character .gold-button {
+    background: var(--tm-green-dark) !important;
+    color: var(--tm-gold-light) !important;
+    border-color: var(--tm-gold) !important;
+    box-shadow: 0 1px 4px #0005;
+    border-radius: 4px;
+}
+
+.dnd5e2.sheet.actor.character .gold-button:hover {
+    background: var(--tm-green-light) !important;
+    box-shadow: 0 0 6px #c9b47c88;
+}
+
+
+/* 11. RAZA, CLASE Y TRASFONDO */
+
+.dnd5e2.sheet.actor.character .pill-lg {
+    background-color: var(--tm-parchment-light) !important;
+    border-color: var(--tm-gold) !important;
+    font-family: "Alegreya", Georgia, serif !important;
+    color: var(--tm-brown);
+    box-shadow: inset 0 0 0 2px #a58a501a, 0 1px 3px #59432d22;
+}
+
+.dnd5e2.sheet.actor.character .pill-lg.texture {
+    background-image: none !important;
+}
+
+.dnd5e2.sheet.actor.character .pill-lg.texture::before {
+    background-image: none !important;
+}
+
+.dnd5e2.sheet.actor.character .pill-lg.empty {
+    background: #f5ecd866 !important;
+    color: var(--tm-brown) !important;
+    border-color: #9c8050 !important;
+    opacity: 1 !important;
+}
+
+.dnd5e2.sheet.actor.character .pill-lg.empty * {
+    color: var(--tm-brown) !important;
+    opacity: 1 !important;
+}
+
+
+/* 12. INVENTARIO Y CAPACIDADES */
+
+.dnd5e2.sheet.actor.character .items-list {
+    background: transparent !important;
+}
+
+.dnd5e2.sheet.actor.character .items-section.card,
+.dnd5e2.sheet.actor.character .encumbrance.card,
+.dnd5e2.sheet.actor.character fieldset.card {
+    background-color: var(--tm-parchment-light) !important;
+    border-color: var(--tm-gold) !important;
+    color: var(--tm-ink);
+}
+
+.dnd5e2.sheet.actor.character .items-section.card {
+    background-image:
+        linear-gradient(#fff9eb99, #fff9eb99),
+        url("/modules/middle-earth-theme/assets/parchment.png") !important;
+    background-size: auto, 700px 700px !important;
+}
+
+.dnd5e2.sheet.actor.character .items-header:not(.disabled) {
+    background: linear-gradient(to right, #202d24, #536349) !important;
+    color: var(--tm-parchment-light) !important;
+    border-bottom: 1px solid var(--tm-gold);
+}
+
+.dnd5e2.sheet.actor.character .items-section.card > .items-header.header {
+    background: linear-gradient(90deg, #354536, #202d24) !important;
+    border-bottom: 1px solid var(--tm-gold) !important;
+    border-radius: 4px 4px 0 0;
+    padding: 5px 10px;
+}
+
+.dnd5e2.sheet.actor.character .items-section.card > .items-header.header .item-name {
+    color: #f3e7cf !important;
+    font-family: "Cinzel", serif !important;
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.dnd5e2.sheet.actor.character fieldset.card legend {
+    background: var(--tm-parchment-light) !important;
+    color: var(--tm-brown);
+}
+
+/* Filas del inventario */
+
+.dnd5e2.sheet.actor.character .inventory-list .item {
+    background: rgba(165, 138, 80, 0.055) !important;
+    border-bottom: 1px dotted rgba(165, 138, 80, 0.35) !important;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .item:last-child {
+    border-bottom: none !important;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .item:hover {
+    background: rgba(83, 99, 73, 0.16) !important;
+    box-shadow: inset 3px 0 0 var(--tm-gold);
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .item .item-name {
+    color: var(--tm-ink);
+}
+
+/* Controles del inventario */
+
+.dnd5e2.sheet.actor.character .inventory-list .filter-control {
+    color: var(--tm-brown) !important;
+    border: 1px solid transparent !important;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .filter-control:hover {
+    background: rgba(165, 138, 80, 0.18) !important;
+    border-color: var(--tm-gold) !important;
+    color: var(--tm-green) !important;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .filter-control.active {
+    background: var(--tm-green) !important;
+    border-color: var(--tm-gold) !important;
+    color: #f3e7cf !important;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .item-controls .item-control {
+    color: #806b48 !important;
+    border-radius: 3px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .item-controls .item-control:hover {
+    background: rgba(165, 138, 80, 0.2) !important;
+    color: var(--tm-green) !important;
+}
+
+.dnd5e2.sheet.actor.character .inventory-list .filter-control i,
+.dnd5e2.sheet.actor.character .inventory-list .item-control i {
+    color: inherit !important;
+}
+
+
+/* 13. HABILIDADES, HERRAMIENTAS Y SALVACIONES */
+
+.dnd5e2.sheet.actor.character .skills,
+.dnd5e2.sheet.actor.character .tools,
+.dnd5e2.sheet.actor.character .saves {
+    background-image:
+        linear-gradient(#fff9eb99, #fff9eb99),
+        url("/modules/middle-earth-theme/assets/parchment.png") !important;
+    background-size: auto, 700px 700px !important;
+    border-color: var(--tm-gold) !important;
+    color: var(--tm-ink);
+}
+
+.dnd5e2.sheet.actor.character .skills > h3,
+.dnd5e2.sheet.actor.character .tools > h3,
+.dnd5e2.sheet.actor.character .saves > h3 {
+    background: linear-gradient(90deg, #26382b, #435640, #26382b) !important;
+    color: #f5ecd8 !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    padding: 7px 4px;
+    border-bottom: 2px solid var(--tm-gold);
+    border-radius: 3px;
+    text-shadow: 0 1px 2px #0006;
+}
+
+.dnd5e2.sheet.actor.character .skills > h3 *,
+.dnd5e2.sheet.actor.character .tools > h3 *,
+.dnd5e2.sheet.actor.character .saves > h3 * {
+    color: #f5ecd8 !important;
+    text-shadow: 0 1px 2px #0006;
+}
+
+.dnd5e2.sheet.actor.character .skills > h3 i,
+.dnd5e2.sheet.actor.character .tools > h3 i,
+.dnd5e2.sheet.actor.character .saves > h3 i {
+    color: var(--tm-gold-light) !important;
+}
+
+/* Grupos de competencias y resistencias */
+
+.dnd5e2.sheet.actor.character .pills-group,
+.dnd5e2.sheet.actor.character .pills-group.empty {
+    opacity: 1 !important;
+    color: var(--tm-brown) !important;
+}
+
+.dnd5e2.sheet.actor.character .pills-group > h3,
+.dnd5e2.sheet.actor.character .pills-group > h3 * {
+    color: var(--tm-brown) !important;
+    opacity: 1 !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    font-weight: 600;
+}
+
+.dnd5e2.sheet.actor.character .pills-group.empty > h3 {
+    color: #887452 !important;
+}
+
+.dnd5e2.sheet.actor.character .skills li:hover,
+.dnd5e2.sheet.actor.character .tools li:hover,
+.dnd5e2.sheet.actor.character .saves li:hover {
+    background-color: #a58a501a;
+    border-radius: 3px;
+}
+
+
+/* 14. LANZAMIENTO DE CONJUROS */
+
+.dnd5e2.sheet.actor.character .spellcasting.card .header {
+    background: linear-gradient(90deg, #354536, #202d24) !important;
+    border-bottom: 1px solid var(--tm-gold) !important;
+}
+
+.dnd5e2.sheet.actor.character .spellcasting.card .header h3 {
+    color: #f3e7cf !important;
+    font-family: "Cinzel", serif !important;
+}
+
+.dnd5e2.sheet.actor.character .spellcasting.card .info {
+    background: rgba(165, 138, 80, 0.06) !important;
+}
+
+.dnd5e2.sheet.actor.character .spellcasting.card .info .label {
+    color: #806b48 !important;
+}
+
+.dnd5e2.sheet.actor.character .spellcasting.card .info .value {
+    color: var(--tm-green) !important;
+    font-weight: 700;
+}
+
+.dnd5e2.sheet.actor.character .spellcasting.card .radio-button {
+    color: var(--tm-gold-light) !important;
+}
+
+
+/* 15. ROMBOS Y EMBLEMAS */
+
+.dnd5e2.sheet.actor.character .lozenge {
+    background-image: url("/modules/middle-earth-theme/assets/lozenge.svg") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    filter: none !important;
+    color: #fff3d4 !important;
+    text-shadow: 0 1px 3px #000;
+}
+
+.dnd5e2.sheet.actor.character .lozenge .value {
+    transform: translateY(3px);
+}
+
+.dnd5e2.sheet.actor.character .lozenge .label {
+    transform: translateY(-2px);
+}
+
+.dnd5e2.sheet.actor.character .lozenge.rollable:hover {
+    filter: brightness(1.25) !important;
+}
+
+/* Medallón de nivel */
+
+.dnd5e2.sheet.actor.character .level-badge {
+    background-image: url("/modules/middle-earth-theme/assets/level-badge.webp") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    color: #fff3d4 !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    text-shadow: 0 2px 3px #000, 0 0 5px #000;
+}
+
+/* Escudo de clase de armadura */
+
+.dnd5e2.sheet.actor.character .ac-badge {
+    background-image: url("/modules/middle-earth-theme/assets/ac-badge.webp") !important;
+    background-size: contain !important;
+    background-position: calc(50% - 5px) calc(50% - 4px) !important;
+    background-repeat: no-repeat !important;
+    color: #fff3d4 !important;
+    font-family: "Cinzel", Georgia, serif !important;
+    text-shadow: 0 2px 3px #000, 0 0 5px #000, 0 0 8px #000;
+}
+
+/* Inspiración */
+
+.dnd5e2.sheet.actor.character .inspiration {
+    background-image: url("/modules/middle-earth-theme/assets/inspiration.webp") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+
+/* 16. PESTAÑAS LATERALES */
+
+.dnd5e2.sheet.actor.character .tabs-right {
+    background: var(--tm-green-dark) !important;
+}
+
+.dnd5e2.sheet.actor.character .tabs-right .item {
+    background: var(--tm-green) !important;
+    color: var(--tm-parchment-light) !important;
+    border: 1px solid #a58a5055 !important;
+}
+
+.dnd5e2.sheet.actor.character .tabs-right .item.active {
+    background: var(--tm-gold) !important;
+    color: var(--tm-green-dark) !important;
+}
+
+.dnd5e2.sheet.actor.character .tabs-right .item:not(.active):hover {
+    background: var(--tm-green-light) !important;
+}
+
+
+/* 17. TIPOGRAFÍAS Y ELEMENTOS GENERALES */
+
+.dnd5e2.sheet.actor.character .roboto,
+.dnd5e2.sheet.actor.character .roboto-condensed,
+.dnd5e2.sheet.actor.character .item-name,
+.dnd5e2.sheet.actor.character input,
+.dnd5e2.sheet.actor.character textarea,
+.dnd5e2.sheet.actor.character select {
+    font-family: "Alegreya", Georgia, serif;
+}
+
+.dnd5e2.sheet.actor.character .tab h3:not(.item-name),
+.dnd5e2.sheet.actor.character .roboto-upper {
+    font-family: "Cinzel", Georgia, serif !important;
+}
+
+.dnd5e2.sheet.actor.character search {
+    background: var(--tm-parchment-light) !important;
+    border-color: var(--tm-gold);
+}
+
+.dnd5e2.sheet.actor.character ::-webkit-scrollbar-thumb {
+    background: var(--tm-gold);
+    border-radius: 4px;
+}
+
+/* Marcos de los paneles */
+
+.dnd5e2.sheet.actor.character :is(.skills, .tools, .saves, .items-section.card) {
+    border: 1px solid var(--tm-gold) !important;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 2px #a58a501a, 0 2px 4px #59432d22;
+}
+
+
+/* 18. MODO OSCURO: CONTRASTE Y LEGIBILIDAD */
+
+/* Nombres de habilidades */
+
+body.theme-dark .dnd5e2.sheet.actor.character .skill-name {
+    color: #f3e7cf !important;
+}
+
+/* Números de características */
+
+body.theme-dark .dnd5e2.sheet.actor.character .ability-score .mod,
+body.theme-dark .dnd5e2.sheet.actor.character .ability-score .score {
+    color: #fff3d6 !important;
+    font-weight: 700 !important;
+    text-shadow:
+        1px 1px 2px #101810,
+        -1px -1px 2px #101810,
+        0 0 4px #101810 !important;
+    -webkit-text-stroke: 0.3px #202d24;
+}
+
+/* Nombres de las tiradas de salvación */
+
+body.theme-dark .dnd5e2.sheet.actor.character a.saving-throw {
+    color: #d8c9a8 !important;
+    text-shadow: 0 1px 2px #202d24;
+}
+
+/* Etiquetas de competencias */
+
+body.theme-dark .dnd5e2.sheet.actor.character li.pill .label {
+    color: #d8c9a8 !important;
+    text-shadow: 0 1px 2px #202d24 !important;
+}
+
+/* Monedas */
+
+body.theme-dark .dnd5e2.sheet.actor.character input[name^="system.currency"] {
+    color: #d8c9a8 !important;
+    caret-color: #d8c9a8;
+}
+
+/* Panel de lanzamiento de conjuros */
+
+body.theme-dark .dnd5e2.sheet.actor.character .spellcasting.card .info .label {
+    color: #d8c9a8 !important;
+}
+
+body.theme-dark .dnd5e2.sheet.actor.character .spellcasting.card .info .value {
+    color: #e5dfce !important;
+}
+
+/* Clase original */
+
+body.theme-dark .dnd5e2.sheet.actor.character select[name="system.details.originalClass"] {
+    color: #d8c9a8 !important;
+}
+
+/* Sintonización */
+
+body.theme-dark .dnd5e2.sheet.actor.character .attunement .value,
+body.theme-dark .dnd5e2.sheet.actor.character .attunement .separator,
+body.theme-dark .dnd5e2.sheet.actor.character .attunement input.max {
+    color: #d8c9a8 !important;
+}
+
+/* Campos de texto editables */
+
+body.theme-dark .dnd5e2.sheet.actor.character textarea.untext {
+    color: #a39880 !important;
+    caret-color: #a39880 !important;
+}
+
+/* Nombres y descripciones de dotes */
+
+body.theme-dark .dnd5e2.sheet.actor.character .form-group > label,
+body.theme-dark .dnd5e2.sheet.actor.character .form-group > .hint {
+    color: #a39880 !important;
+}
