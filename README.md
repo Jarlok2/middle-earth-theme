@@ -16,7 +16,6 @@ Una combinación de pergamino, tonos verdes, detalles dorados y tipografías de 
 
 <img width="800" height="823" alt="image" src="https://github.com/user-attachments/assets/50fbcfcc-97bf-46b3-a684-6ab38c79336e" />
 <img width="796" height="826" alt="image" src="https://github.com/user-attachments/assets/b1c5b327-05b6-406b-9914-a6bde326d70a" />
-<img width="792" height="826" alt="image" src="https://github.com/user-attachments/assets/570a6821-9b0f-4c80-857c-41f513b86e93" />
 
 </div>
 
